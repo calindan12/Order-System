@@ -163,9 +163,9 @@ Rezultatele arată că aplicația este bine testată și robustă.
 
 ## 📚 Referințe
 
-[1] JaCoCo Documentation, https://www.jacoco.org, Data accesării: 23 aprilie 2026  
-[2] PIT Mutation Testing, https://pitest.org, Data accesării: 23 aprilie 2026  
-[3] OpenAI, ChatGPT, https://chatgpt.com, Data generării: aprilie 2026  
+[1] JaCoCo Documentation, https://www.jacoco.org
+[2] PIT Mutation Testing, https://pitest.org
+[3] OpenAI, ChatGPT, https://chatgpt.com 
 
 
 
